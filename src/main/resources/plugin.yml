@@ -1,0 +1,13 @@
+name: SparkChats
+version: '${project.version}'
+main: com.scratchdev.sparkchats.SparkChats
+api-version: '1.21'
+author: ScratchDev
+
+commands:
+  creload:
+    usage: /<command>
+
+permissions:
+  spark.command.chatsreload:
+    default: op

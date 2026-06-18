@@ -1,0 +1,11 @@
+Staffchat:
+  command: sc
+  prefix: "&b[Staff]"
+  permission: spark.chat.staff
+  enabled: true
+
+Adminchat:
+  command: ac
+  prefix: "&c[Admin]"
+  permission: spark.chat.admin
+  enabled: true

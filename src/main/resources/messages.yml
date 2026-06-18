@@ -1,0 +1,5 @@
+chat-enabled: "&a%chat% enabled."
+chat-disabled: "&c%chat% disabled."
+no-permission: "&cYou do not have permission."
+chat-disabled-error: "&cThis chat is disabled."
+reload-success: "&aConfiguration reloaded."
